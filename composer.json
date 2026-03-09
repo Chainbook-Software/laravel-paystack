@@ -1,0 +1,49 @@
+{
+    "name": "chainbook/paystack",
+    "description": "A Laravel package for seamless Paystack payment integration — initialize transactions, verify payments, manage customers, plans and subscriptions.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["paystack", "laravel", "payment", "africa", "nigeria", "ghana", "south-africa"],
+    "homepage": "https://github.com/chainbook/paystack",
+    "authors": [
+        {
+            "name": "Chainbook",
+            "email": "developer@chainbook.com",
+            "homepage": "https://github.com/chainbook"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "laravel/framework": "^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Chainbook\\Paystack\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Chainbook\\Paystack\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Chainbook\\Paystack\\PaystackServiceProvider"
+            ],
+            "aliases": {
+                "Paystack": "Chainbook\\Paystack\\Facades\\Paystack"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
